@@ -35,7 +35,7 @@ export const products: Product[] = [
     price: 74,
     image: "/images/nimbalo-low.jpg",
     description:
-      "Une basse en toile, facile à porter, qui va avec tout du lundi au dimanche.",
+      "Une basse en daim perforé, facile à porter, qui va avec tout du lundi au dimanche.",
   },
   {
     slug: "vortaq-high",
