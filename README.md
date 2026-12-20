@@ -26,7 +26,7 @@ Prérequis : [Node.js](https://nodejs.org) 20 ou plus récent (npm est inclus) e
 
 ```bash
 # 1. Récupérer le projet
-git clone https://github.com/imran95c/Kylqo.git
+git clone https://github.com/Imran95c/Kylqo.git
 cd Kylqo
 
 # 2. (Facultatif) créer le fichier des variables d'environnement

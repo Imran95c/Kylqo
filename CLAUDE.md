@@ -7,7 +7,8 @@ scolaire « ShopCraft ». C'est un site vitrine avec panier, sans aucune vente r
 
 - Code du site : `site/` (Next.js App Router + TypeScript + Tailwind CSS).
 - Catalogue : `site/data/products.ts` (10 sneakers inventées).
-- Panier : `site/components/CartProvider.tsx` (React Context + `localStorage`).
+- Panier : `site/lib/cart.ts` (store `useSyncExternalStore` + `localStorage`),
+  affiché par `site/components/CartView.tsx`.
 - Pages : `/` (catalogue), `/produits/[slug]` (détail), `/panier` (panier).
 
 ## Règles à respecter
@@ -20,7 +21,8 @@ scolaire « ShopCraft ». C'est un site vitrine avec panier, sans aucune vente r
    `localStorage` du navigateur.
 3. **Produits inventés uniquement.** Aucune vraie marque, aucun nom de modèle
    existant, aucun logo.
-4. **Images libres de droits** (Unsplash / Pexels) sans logo visible. Chaque
+4. **Images libres de droits** (Unsplash / Pexels) sans logo visible, copiées
+   dans `site/public/images/`. Chaque
    image ajoutée doit être listée dans `CREDITS.md`.
 5. **Mobile d'abord.** Styles Tailwind pensés pour petit écran, puis `sm:`,
    `md:`, `lg:` pour élargir.
