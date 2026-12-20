@@ -5,10 +5,10 @@ import AddToCartButton from "./AddToCartButton";
 
 export default function ProductCard({
   product,
-  priority = false,
+  eager = false,
 }: {
   product: Product;
-  priority?: boolean;
+  eager?: boolean;
 }) {
   return (
     <article className="flex flex-col overflow-hidden rounded-2xl border border-stone-200 bg-white">
@@ -20,7 +20,8 @@ export default function ProductCard({
             fill
             sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw"
             className="object-cover transition group-hover:scale-105"
-            priority={priority}
+            loading={eager ? "eager" : "lazy"}
+            fetchPriority={eager ? "high" : "auto"}
           />
         </div>
         <div className="px-4 pt-4">
