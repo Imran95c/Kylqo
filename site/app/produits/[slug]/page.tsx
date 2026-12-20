@@ -5,8 +5,6 @@ import { notFound } from "next/navigation";
 import AddToCartButton from "@/components/AddToCartButton";
 import { formatPrice, getProduct, products } from "@/data/products";
 
-export const dynamicParams = false;
-
 export function generateStaticParams() {
   return products.map((p) => ({ slug: p.slug }));
 }
